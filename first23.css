@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+button{
+    height: 100px;
+    width: 100px;
+    boarder:1px solid black;
+}
+
+#red{
+    background-color: red;
+    }
+
+#blue{
+    background-color:blue;
+    }    
+
+#green{
+    background-color:green;
+    }    
+
+#yellow{
+    background-color: yellow;
+    }    
+
+#pink{
+    background-color: pink;
+    }    
+    
